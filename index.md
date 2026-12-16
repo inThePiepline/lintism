@@ -1,10 +1,10 @@
 ---
 layout: home
 title: "Lintism"
-description: "Lintism is the religion of Zipangeath."
+description: "Lintism is the religion of Zipangea."
 ---
 
-**Lintism is the religion of Zipangeath.**
+**Lintism is the religion of Zipangea.**
 
 ## Dogma
 * Living in Truth.
